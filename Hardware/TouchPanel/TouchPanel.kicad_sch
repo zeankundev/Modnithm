@@ -4,8 +4,121 @@
 	(generator_version "9.0")
 	(uuid "afd456bb-8c05-49f7-9d2b-6534b2551116")
 	(paper "A4")
+	(title_block
+		(title "Modnithm Touch Panel (1/4)")
+		(date "2026-03-21")
+		(rev "1.0")
+		(company "zeankun")
+	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x05"
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -21,8 +134,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x05"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -47,7 +160,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -74,10 +187,10 @@
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x05_1_1"
+			(symbol "Conn_01x06_1_1"
 				(rectangle
 					(start -1.27 6.35)
-					(end 1.27 -6.35)
+					(end 1.27 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -133,6 +246,17 @@
 				(rectangle
 					(start -1.27 -4.953)
 					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -224,6 +348,24 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -355,6 +497,130 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name "~"
 						(effects
 							(font
@@ -549,6 +815,261 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED:SK6805"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 5.08 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "SK6805"
+				(at 1.27 -5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+				(at 1.27 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/3484/3484_Datasheet.pdf"
+				(at 2.54 -9.525 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED*SK6805*PLCC*2.4x2.7mm*P1.3mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SK6805_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "SK6805_0_1"
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SK6805_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1328,6 +1849,142 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VBUS"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "These lines are logic shifted to 5V"
+		(exclude_from_sim no)
+		(at 72.136 42.164 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5610dfc4-4fa8-466d-9087-9ca69b1851e4")
 	)
 	(text "N.B. Pullups are provided\nby the main brains component\nof the controller"
 		(exclude_from_sim no)
@@ -1351,9 +2008,20 @@
 		)
 		(uuid "830ca3f5-b093-4501-bb09-3812fea2c114")
 	)
-	(text "GND"
+	(text "5V"
 		(exclude_from_sim no)
 		(at 56.896 32.004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e03d0cd-c9f4-49b6-b8da-89f9335097ff")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 56.896 34.544 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1364,7 +2032,7 @@
 	)
 	(text "TOUCH_SCL"
 		(exclude_from_sim no)
-		(at 56.896 37.084 0)
+		(at 56.896 39.624 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1375,7 +2043,7 @@
 	)
 	(text "NEOPIXEL"
 		(exclude_from_sim no)
-		(at 56.896 39.624 0)
+		(at 56.896 42.164 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1397,7 +2065,7 @@
 	)
 	(text "TOUCH_SDA"
 		(exclude_from_sim no)
-		(at 56.896 34.544 0)
+		(at 56.896 37.084 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1419,10 +2087,28 @@
 		(uuid "2ec8caa7-2fd5-4b6d-a7dc-31f2deb5316f")
 	)
 	(junction
+		(at 130.81 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "388816a8-6d2e-47df-a085-b941f3fd8773")
+	)
+	(junction
 		(at 36.83 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b0630b8-6f11-45a5-90f9-18abebf79ade")
+	)
+	(junction
+		(at 200.66 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f934e09-5c2d-427c-8015-3cca5f38b318")
+	)
+	(junction
+		(at 109.22 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6283f1e1-92ff-4fca-9097-e4cab2f688b4")
 	)
 	(junction
 		(at 130.81 129.54)
@@ -1431,13 +2117,43 @@
 		(uuid "8c822acf-eb80-401c-aac9-5210d59d0917")
 	)
 	(junction
+		(at 222.25 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99f5c1bf-23b7-4240-83a5-0ed1151ef830")
+	)
+	(junction
+		(at 200.66 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1e1ff2b-dd59-4171-8891-e9722ef71203")
+	)
+	(junction
+		(at 177.8 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a64390c0-da07-41b0-9a7f-613cfe324b74")
+	)
+	(junction
+		(at 177.8 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b22bb4e3-b6e9-4fe1-be2b-dbf2169a32cb")
+	)
+	(junction
 		(at 86.36 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b27dab89-bb3d-417e-accf-26eea3a7d951")
 	)
 	(junction
-		(at 31.75 31.75)
+		(at 222.25 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "caea3876-3ce9-4138-9610-8f1c4aaeaaa4")
+	)
+	(junction
+		(at 31.75 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da5c80c5-7804-42f6-9b71-2c490db9722a")
@@ -1445,6 +2161,16 @@
 	(no_connect
 		(at 118.11 104.14)
 		(uuid "7c459e7a-c096-4cc8-be0d-d6db9f1cf4b6")
+	)
+	(wire
+		(pts
+			(xy 143.51 25.4) (xy 143.51 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00810c1b-58d5-4998-8362-a6f3cc1af6e0")
 	)
 	(polyline
 		(pts
@@ -1455,6 +2181,16 @@
 			(type default)
 		)
 		(uuid "016719f8-a302-4f92-8acc-73f90432f88b")
+	)
+	(wire
+		(pts
+			(xy 222.25 41.91) (xy 243.84 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05eded4f-c1c6-4a10-97e1-3e83c92e8e56")
 	)
 	(wire
 		(pts
@@ -1488,7 +2224,17 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 31.75) (xy 24.13 39.37)
+			(xy 222.25 57.15) (xy 243.84 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1868c753-51ed-4773-885c-71b5aabd524f")
+	)
+	(wire
+		(pts
+			(xy 24.13 34.29) (xy 24.13 41.91)
 		)
 		(stroke
 			(width 0)
@@ -1498,7 +2244,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 36.83) (xy 49.53 36.83)
+			(xy 38.1 39.37) (xy 49.53 39.37)
 		)
 		(stroke
 			(width 0)
@@ -1508,7 +2254,27 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 34.29) (xy 49.53 34.29)
+			(xy 121.92 39.37) (xy 123.19 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ef6ab23-c709-426e-83dc-ac58a0480823")
+	)
+	(wire
+		(pts
+			(xy 229.87 49.53) (xy 236.22 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "236cc246-b6c0-4d62-b2fb-8397ff836cb1")
+	)
+	(wire
+		(pts
+			(xy 38.1 36.83) (xy 49.53 36.83)
 		)
 		(stroke
 			(width 0)
@@ -1518,13 +2284,23 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 31.75) (xy 31.75 31.75)
+			(xy 49.53 34.29) (xy 31.75 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "25827ffd-37be-45a0-9e42-c5ffc386980e")
+	)
+	(wire
+		(pts
+			(xy 177.8 39.37) (xy 177.8 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25a4a166-3cd3-4aa0-97f1-62ac903d12f4")
 	)
 	(wire
 		(pts
@@ -1548,6 +2324,26 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 120.65) (xy 97.79 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31db6671-8dc7-41b4-ac8f-793a48036d59")
+	)
+	(wire
+		(pts
+			(xy 19.05 31.75) (xy 49.53 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e520992-e17e-4da2-9ce8-a24c1b310ce0")
+	)
+	(wire
+		(pts
 			(xy 109.22 119.38) (xy 118.11 119.38)
 		)
 		(stroke
@@ -1558,6 +2354,56 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 82.55) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42132d01-1c2e-4b4b-9945-3db7fa5a044f")
+	)
+	(wire
+		(pts
+			(xy 19.05 26.67) (xy 19.05 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "443bb528-5fe4-455b-afaf-9fe6af27522b")
+	)
+	(wire
+		(pts
+			(xy 143.51 106.68) (xy 149.86 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c7ba9d-0477-40c4-be63-0f587e657ae3")
+	)
+	(wire
+		(pts
+			(xy 121.92 34.29) (xy 137.16 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47c9af55-846f-41de-ad8c-d7323d34dedd")
+	)
+	(wire
+		(pts
+			(xy 121.92 36.83) (xy 123.19 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "585bf22b-2286-49a1-ab4b-7709ce9a6179")
+	)
+	(wire
+		(pts
 			(xy 102.87 96.52) (xy 118.11 96.52)
 		)
 		(stroke
@@ -1565,6 +2411,16 @@
 			(type default)
 		)
 		(uuid "58a3f856-220b-49f3-81f3-5f76d8e9140c")
+	)
+	(wire
+		(pts
+			(xy 251.46 49.53) (xy 256.54 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59057a73-c098-49c4-81e9-f7310cba006d")
 	)
 	(polyline
 		(pts
@@ -1578,13 +2434,43 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 39.37) (xy 49.53 39.37)
+			(xy 143.51 114.3) (xy 149.86 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644d991f-b449-4a2d-b2ca-f68cccc365c2")
+	)
+	(wire
+		(pts
+			(xy 177.8 57.15) (xy 177.8 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "645b075f-fd5c-4249-a738-f3db78b7d4ad")
+	)
+	(wire
+		(pts
+			(xy 38.1 41.91) (xy 49.53 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "65b5515c-853f-4003-9588-32898970e430")
+	)
+	(wire
+		(pts
+			(xy 137.16 25.4) (xy 137.16 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67dab25b-83c1-4c0e-b663-09cf80e37065")
 	)
 	(wire
 		(pts
@@ -1595,6 +2481,56 @@
 			(type default)
 		)
 		(uuid "6afa580c-92dc-4e6b-869f-552f81f8a75d")
+	)
+	(wire
+		(pts
+			(xy 208.28 49.53) (xy 214.63 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c614662-d0a6-4fb9-aa42-11d135587945")
+	)
+	(wire
+		(pts
+			(xy 185.42 49.53) (xy 193.04 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f3f82af-5041-462c-aab1-b148b114ffe0")
+	)
+	(wire
+		(pts
+			(xy 143.51 104.14) (xy 149.86 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "716ada16-97ff-43d8-9c6b-25a73a9664f0")
+	)
+	(wire
+		(pts
+			(xy 137.16 34.29) (xy 137.16 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86d0eb0b-7130-4c21-9a27-2bcd8456af84")
+	)
+	(wire
+		(pts
+			(xy 137.16 29.21) (xy 121.92 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d7cd094-6422-41f5-a370-a14981425621")
 	)
 	(polyline
 		(pts
@@ -1618,6 +2554,46 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 49.53) (xy 170.18 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94029e18-67ff-47c8-9d38-265dd248703c")
+	)
+	(wire
+		(pts
+			(xy 200.66 41.91) (xy 222.25 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c232b24-468f-4e87-9ba2-1e7e1d5c9c96")
+	)
+	(wire
+		(pts
+			(xy 143.51 119.38) (xy 149.86 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dbb8500-b29d-4674-b62e-cfd8aa8a8aa2")
+	)
+	(wire
+		(pts
+			(xy 97.79 114.3) (xy 118.11 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f0ef235-0757-4911-8683-4189f661630b")
+	)
+	(wire
+		(pts
 			(xy 95.25 96.52) (xy 95.25 101.6)
 		)
 		(stroke
@@ -1638,13 +2614,53 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 31.75) (xy 31.75 33.02)
+			(xy 97.79 129.54) (xy 97.79 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab99b14f-eaa5-4d74-8f82-df3c6283f219")
+	)
+	(wire
+		(pts
+			(xy 177.8 41.91) (xy 200.66 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b33de0ac-0612-404f-8c12-67ac561fd358")
+	)
+	(wire
+		(pts
+			(xy 143.51 111.76) (xy 149.86 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6c8519d-3043-4994-8583-4c9573720b68")
+	)
+	(wire
+		(pts
+			(xy 31.75 34.29) (xy 31.75 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b79c2f87-b4f6-4d25-80de-515d828f935d")
+	)
+	(wire
+		(pts
+			(xy 143.51 31.75) (xy 121.92 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b90b57a2-0a4e-445a-bea2-9d14a93d6af2")
 	)
 	(wire
 		(pts
@@ -1655,6 +2671,16 @@
 			(type default)
 		)
 		(uuid "bca1bdf3-15d8-4fa8-b567-d4c4a745dcac")
+	)
+	(wire
+		(pts
+			(xy 130.81 69.85) (xy 130.81 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bded7c4b-2e00-41b5-9183-00ceec79dcde")
 	)
 	(wire
 		(pts
@@ -1688,6 +2714,46 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 57.15) (xy 200.66 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc24e487-6b0f-484d-a5d9-b45a4a125cee")
+	)
+	(wire
+		(pts
+			(xy 200.66 57.15) (xy 222.25 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a32659-961f-45a5-83d5-ce5de9b6577b")
+	)
+	(wire
+		(pts
+			(xy 130.81 74.93) (xy 116.84 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d625425a-5034-4efb-9d7f-fb12552a2b39")
+	)
+	(wire
+		(pts
+			(xy 143.51 116.84) (xy 149.86 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daee9cc9-c348-4457-adc7-9926a8d42d35")
+	)
+	(wire
+		(pts
 			(xy 109.22 129.54) (xy 109.22 128.27)
 		)
 		(stroke
@@ -1698,13 +2764,43 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 31.75) (xy 24.13 31.75)
+			(xy 31.75 34.29) (xy 24.13 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ddba6e96-4c06-43b6-a4c9-4ff2ed6c03cc")
+	)
+	(wire
+		(pts
+			(xy 130.81 88.9) (xy 130.81 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e000e6a9-0146-440d-aa2f-c55a0540a85f")
+	)
+	(wire
+		(pts
+			(xy 143.51 109.22) (xy 149.86 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e18232e2-f7f5-4682-9508-3c261c14067e")
+	)
+	(wire
+		(pts
+			(xy 121.92 41.91) (xy 123.19 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f172fe38-c47b-44c3-a8da-131ae03ac9e4")
 	)
 	(wire
 		(pts
@@ -1728,6 +2824,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 121.92) (xy 149.86 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6ae26c6-bf77-4775-b85d-cfcccc7b5244")
+	)
+	(wire
+		(pts
 			(xy 68.58 93.98) (xy 68.58 101.6)
 		)
 		(stroke
@@ -1746,6 +2852,16 @@
 		)
 		(uuid "f8e40884-4295-477c-9a07-829cd0e9d706")
 	)
+	(polyline
+		(pts
+			(xy 67.31 41.91) (xy 71.12 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa43045f-8602-46bc-b7b8-b0e4e39f7030")
+	)
 	(wire
 		(pts
 			(xy 102.87 99.06) (xy 118.11 99.06)
@@ -1755,6 +2871,26 @@
 			(type default)
 		)
 		(uuid "fb89839e-d4a6-4545-a1bf-19c41efaef9e")
+	)
+	(wire
+		(pts
+			(xy 109.22 129.54) (xy 97.79 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe3695bd-dee8-453e-adcd-04712272de88")
+	)
+	(label "NP_IN"
+		(at 162.56 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1dc697eb-33ef-4eb1-9835-afdff26eb859")
 	)
 	(label "TOUCH_SDA"
 		(at 77.47 96.52 0)
@@ -1786,8 +2922,18 @@
 		)
 		(uuid "7b6d1554-6dcd-4946-9f1d-4012f4f3c94f")
 	)
+	(label "NP_OUT"
+		(at 256.54 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c8af4d1-f679-4bcf-ad20-6ebadc281aad")
+	)
 	(label "TOUCH_SDA"
-		(at 38.1 34.29 0)
+		(at 38.1 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1796,8 +2942,18 @@
 		)
 		(uuid "a2675d83-2ff8-4608-98d0-4334f97f0d59")
 	)
-	(label "NEOPIXEL"
-		(at 38.1 39.37 0)
+	(label "TOUCH_SCL"
+		(at 123.19 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aee06952-49c4-42ad-acec-4ba0cfb14205")
+	)
+	(label "NP_IN"
+		(at 38.1 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1806,8 +2962,18 @@
 		)
 		(uuid "b3ad47b9-42fe-4a19-a6b5-2abba3c0f65d")
 	)
+	(label "NP_OUT"
+		(at 123.19 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6b25c91-b4b5-4bc8-9b2d-763bcd799416")
+	)
 	(label "TOUCH_SCL"
-		(at 38.1 36.83 0)
+		(at 38.1 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1825,6 +2991,216 @@
 			(justify left bottom)
 		)
 		(uuid "d1b6620e-f299-4b2e-9817-02ccf7788e01")
+	)
+	(label "TOUCH_SDA"
+		(at 123.19 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e179a427-a356-4dc2-8ac6-2c190818fb2d")
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 177.8 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12b28240-f91f-4db5-9999-3aa9bc790fdb")
+		(property "Reference" "#PWR012"
+			(at 177.8 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 177.8 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 177.8 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6c08872c-5b0a-4a60-b29d-d084352bd0ea")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 119.38 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fea8593-e12d-44a3-a3f9-9391c02a92b0")
+		(property "Reference" "TP2"
+			(at 154.686 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 120.6499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7c19078c-b2dd-4b0b-b3fe-841e91ab74c8")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 116.84 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "21adb2db-b8b2-4d90-a77c-935fabe75d0f")
+		(property "Reference" "TP4"
+			(at 154.686 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 118.1099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4c274084-7614-4f3c-9363-a87068f414ad")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
@@ -1898,7 +3274,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 24.13 39.37 0)
+		(at 24.13 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1907,7 +3283,7 @@
 		(fields_autoplaced yes)
 		(uuid "27ca8b97-9353-4768-b66e-f674f8f498af")
 		(property "Reference" "#PWR02"
-			(at 24.13 45.72 0)
+			(at 24.13 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1916,7 +3292,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 24.13 44.45 0)
+			(at 24.13 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1924,7 +3300,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.13 39.37 0)
+			(at 24.13 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1933,7 +3309,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 39.37 0)
+			(at 24.13 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1942,7 +3318,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 24.13 39.37 0)
+			(at 24.13 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1957,6 +3333,365 @@
 			(project "TouchPanel"
 				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:SK6805")
+		(at 200.66 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2dd6af66-9dd9-4d4d-9fd0-95b2599f7fdc")
+		(property "Reference" "D2"
+			(at 210.82 43.1098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6805"
+			(at 210.82 45.6498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+			(at 201.93 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/3484/3484_Datasheet.pdf"
+			(at 203.2 59.055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 200.66 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "6ddc137d-a1dd-4172-9c87-d60e8b950ea3")
+		)
+		(pin "2"
+			(uuid "9bdd4ca0-43ea-4ae7-8165-73a887fe497e")
+		)
+		(pin "3"
+			(uuid "b80dc4a5-5c54-49d7-9eef-d8c26e04e021")
+		)
+		(pin "1"
+			(uuid "52b72904-351d-4efb-a631-21cd9da3fc4c")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:SK6805")
+		(at 177.8 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30b30f82-c9ff-49ae-8309-d17f10707256")
+		(property "Reference" "D1"
+			(at 187.96 43.1098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6805"
+			(at 187.96 45.6498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+			(at 179.07 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/3484/3484_Datasheet.pdf"
+			(at 180.34 59.055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 177.8 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b1f47d8a-b73c-46bf-9290-6f4c95f85f32")
+		)
+		(pin "3"
+			(uuid "0808b232-57ba-433c-9fff-f49bd307042a")
+		)
+		(pin "4"
+			(uuid "e60d0c71-6592-4838-b1ad-58ed0db81fda")
+		)
+		(pin "1"
+			(uuid "9b92c710-6082-4e34-b6ae-72eb0734017f")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 104.14 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "311ba92b-fd46-4dd6-b153-f93091069c00")
+		(property "Reference" "TP8"
+			(at 154.686 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 105.4099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd1437fb-cb7b-408f-b446-cac5ce149b7b")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 116.84 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c0e540b-5a5a-4af0-b581-dac48a453193")
+		(property "Reference" "C2"
+			(at 120.65 77.4699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1u"
+			(at 120.65 80.0099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 117.8052 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 116.84 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9b711431-978f-4af6-9ae9-0a7b92ea40f2")
+		)
+		(pin "1"
+			(uuid "4a1a4c5a-1eb8-4bf9-bb6e-9f686235d554")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 97.79 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c763df8-b4d1-44a3-bd60-d64d39b8f081")
+		(property "Reference" "R1"
+			(at 100.33 123.1899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "75k"
+			(at 100.33 125.7299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 96.012 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 97.79 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 97.79 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b5f9eb9e-4c60-4872-9d68-a664ce3e0c18")
+		)
+		(pin "2"
+			(uuid "025c2c30-1ec3-47d9-9fcd-0a0b3dd53cbf")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -2033,6 +3768,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 137.16 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3df8b9d0-ed2b-40dd-8a14-aba937bb8213")
+		(property "Reference" "#PWR09"
+			(at 137.16 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 137.16 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 137.16 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "00124610-3312-4714-89c0-287985036f7f")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 91.44 97.79 0)
 		(unit 1)
@@ -2093,6 +3894,148 @@
 			(project "TouchPanel"
 				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:SK6805")
+		(at 243.84 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42578101-b632-438f-aa36-ab99cee9355d")
+		(property "Reference" "D4"
+			(at 254 43.1098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6805"
+			(at 254 45.6498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+			(at 245.11 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/3484/3484_Datasheet.pdf"
+			(at 246.38 59.055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 243.84 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "6ddc137d-a1dd-4172-9c87-d60e8b950ea3")
+		)
+		(pin "2"
+			(uuid "9bdd4ca0-43ea-4ae7-8165-73a887fe497e")
+		)
+		(pin "3"
+			(uuid "b80dc4a5-5c54-49d7-9eef-d8c26e04e021")
+		)
+		(pin "1"
+			(uuid "52b72904-351d-4efb-a631-21cd9da3fc4c")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 177.8 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4260ac56-fe79-4ed2-a6ed-6e6aa256d4b7")
+		(property "Reference" "#PWR013"
+			(at 177.8 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 177.8 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 177.8 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f46cebf-cec2-44ee-a963-7a77e0f40e35")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -2170,7 +4113,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 31.75 33.02 180)
+		(at 31.75 35.56 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2179,7 +4122,7 @@
 		(fields_autoplaced yes)
 		(uuid "445f65cc-e843-458f-b931-a8836ae28265")
 		(property "Reference" "#FLG02"
-			(at 31.75 34.925 0)
+			(at 31.75 37.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2188,7 +4131,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 31.75 38.1 0)
+			(at 31.75 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2196,7 +4139,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 33.02 0)
+			(at 31.75 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2205,7 +4148,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 31.75 33.02 0)
+			(at 31.75 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2214,7 +4157,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 31.75 33.02 0)
+			(at 31.75 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2371,6 +4314,566 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 19.05 26.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63db6f4d-4ec7-4f5b-b9af-43195a0788b4")
+		(property "Reference" "#PWR010"
+			(at 19.05 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 19.05 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 19.05 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d1a6ec24-9b5a-46bb-9bca-74b419c80a29")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 116.84 36.83 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ac591f3-bf51-4440-8ba1-f764a1083687")
+		(property "Reference" "J2"
+			(at 118.618 48.514 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x06"
+			(at 118.618 45.974 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
+			(at 116.84 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 116.84 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 116.84 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "68f5c453-2649-4e64-8708-79e445c4a8fd")
+		)
+		(pin "1"
+			(uuid "b039af79-b0d7-4f65-bd77-5e5a80dae0b2")
+		)
+		(pin "3"
+			(uuid "64551179-eb34-451b-9649-f88d233234c3")
+		)
+		(pin "5"
+			(uuid "f53ceba3-126c-4845-acfe-835b3a7053cb")
+		)
+		(pin "4"
+			(uuid "05253a75-33c9-4773-bcb7-090e6db44823")
+		)
+		(pin "6"
+			(uuid "4b76728e-b6df-4cb9-9329-a14b60262b24")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 54.61 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6be0d2c0-e5f3-4c88-b345-ed56071aebb9")
+		(property "Reference" "J1"
+			(at 52.832 22.606 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x06"
+			(at 52.832 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal"
+			(at 54.61 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 54.61 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 54.61 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "201856c1-5606-4738-9edc-715b6b0250b1")
+		)
+		(pin "1"
+			(uuid "3068cdc1-706a-4168-8b80-edc51c1e8293")
+		)
+		(pin "3"
+			(uuid "55c3e9b9-5fc2-4617-8706-6a56d086efb4")
+		)
+		(pin "5"
+			(uuid "41a7dcf9-2a13-4fe9-8f76-74e1fd5332a0")
+		)
+		(pin "4"
+			(uuid "afb6c837-6795-4466-bc39-899d3e9a39f3")
+		)
+		(pin "6"
+			(uuid "1230d7db-92b7-43c1-923e-f9d29e0015f4")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 106.68 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "704a3bd1-20ce-4300-8a42-072869607b6f")
+		(property "Reference" "TP7"
+			(at 154.686 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 107.9499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "71f27431-2119-473b-98db-3e8ac3db3ab3")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78cd5a22-4a7f-467c-8f75-0f64bf6f4222")
+		(property "Reference" "#PWR08"
+			(at 137.16 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "de4f050a-f908-4db1-bd1f-0d9346795145")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8bff5d0f-97ec-484e-9501-3766ba9b3611")
+		(property "Reference" "#PWR07"
+			(at 116.84 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6780ce0f-f41d-4cdf-8fb8-fcd392c1224c")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 111.76 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a185e871-4551-4c35-9cc5-89bdcca3e51b")
+		(property "Reference" "TP5"
+			(at 154.686 111.76 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 113.0299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f548b2d4-4aa7-4517-aa34-f54752e68725")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 143.51 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6a872c9-b99b-4d46-87ca-850ce6672427")
+		(property "Reference" "#PWR011"
+			(at 143.51 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 143.51 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 143.51 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "281f4f6b-1aae-4954-9e02-fe24be4195de")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 130.81 132.08 0)
 		(unit 1)
@@ -2431,6 +4934,206 @@
 			(project "TouchPanel"
 				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 121.92 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0bba806-93f3-46b0-9c07-bfbc5bf4d2ed")
+		(property "Reference" "TP1"
+			(at 154.686 121.92 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 123.1899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1eed5504-9bab-4083-8ecc-bec6beeaa8e7")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 130.81 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8b52e10-9b08-4883-8dc5-c28383c33faa")
+		(property "Reference" "#PWR06"
+			(at 130.81 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 130.81 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ebeeefa-d678-448a-9562-1b54844aa672")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 109.22 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd0cd9ae-260a-4e25-b9d6-84d6139c5e6f")
+		(property "Reference" "TP6"
+			(at 154.686 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 110.4899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c5ffe756-3e1b-4ca1-8b89-0452b36b3fdc")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -2569,16 +5272,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
-		(at 54.61 34.29 0)
+		(lib_id "Connector:TestPoint")
+		(at 149.86 114.3 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c88e538e-28f1-48f1-af7c-3781130ed98b")
-		(property "Reference" "J1"
-			(at 51.816 23.622 0)
+		(uuid "deb96553-d478-431d-b407-ec09184a78c7")
+		(property "Reference" "TP3"
+			(at 154.686 114.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2586,17 +5289,18 @@
 				(justify left)
 			)
 		)
-		(property "Value" "JST_IN"
-			(at 51.816 26.162 0)
+		(property "Value" "TestPoint"
+			(at 154.94 115.5699 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
-			(at 54.61 34.29 0)
+		(property "Footprint" "Modnithm_Touch:Chu_TouchPad"
+			(at 149.86 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2605,7 +5309,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 54.61 34.29 0)
+			(at 149.86 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2613,8 +5317,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 54.61 34.29 0)
+		(property "Description" "test point"
+			(at 149.86 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2623,24 +5327,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe582f6c-2e4d-40f7-89fe-00dda51722da")
-		)
-		(pin "2"
-			(uuid "525fe7e3-b377-4588-a14e-a3ec6c968266")
-		)
-		(pin "3"
-			(uuid "78422947-0d51-4151-9bcd-315594b2c36f")
-		)
-		(pin "5"
-			(uuid "6ef02ad8-c3d6-4939-80fd-536a56d263f2")
-		)
-		(pin "4"
-			(uuid "7113d144-772f-42d6-a10f-18a888b3bdbe")
+			(uuid "149f5932-8339-4ea8-9c05-8caaa09b94b1")
 		)
 		(instances
 			(project "TouchPanel"
 				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
-					(reference "J1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -2711,6 +5403,82 @@
 			(project "TouchPanel"
 				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
 					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:SK6805")
+		(at 222.25 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e8ff2ec8-fae1-47de-a621-2e23f7865895")
+		(property "Reference" "D3"
+			(at 232.41 43.1098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6805"
+			(at 232.41 45.6498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm"
+			(at 223.52 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/3484/3484_Datasheet.pdf"
+			(at 224.79 59.055 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 222.25 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "6ddc137d-a1dd-4172-9c87-d60e8b950ea3")
+		)
+		(pin "2"
+			(uuid "9bdd4ca0-43ea-4ae7-8165-73a887fe497e")
+		)
+		(pin "3"
+			(uuid "b80dc4a5-5c54-49d7-9eef-d8c26e04e021")
+		)
+		(pin "1"
+			(uuid "52b72904-351d-4efb-a631-21cd9da3fc4c")
+		)
+		(instances
+			(project "TouchPanel"
+				(path "/afd456bb-8c05-49f7-9d2b-6534b2551116"
+					(reference "D3")
 					(unit 1)
 				)
 			)
